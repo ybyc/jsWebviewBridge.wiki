@@ -49,7 +49,7 @@ const getBridge = function() {
 ```javascript
 getBridge().then(bridge => {
   // 在此处获取bridge
-  // 可以通过bridge。registerHandler方法注册handler供App调用
+  // 可以通过bridge.registerHandler方法注册handler供App调用
   // 也可以通过bridge.callHandler方法调用App中提供的handler
 }).catch(err => {
 
