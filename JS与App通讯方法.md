@@ -8,13 +8,9 @@ const setupWebViewJavascriptBridge = function(callback) {
   if (window.WebViewJavascriptBridge) {
     return callback(window.WebViewJavascriptBridge)
   } else {
-    document.addEventListener(
-      'WebViewJavascriptBridgeReady',
-      function() {
-        callback(window.WebViewJavascriptBridge)
-      },
-      false
-    )
+    document.addEventListener('WebViewJavascriptBridgeReady', function() {
+      callback(window.WebViewJavascriptBridge)
+    }, false)
   }
   if (window.WVJBCallbacks) {
     return window.WVJBCallbacks.push(callback)
