@@ -130,3 +130,13 @@ bridge.callHandler('getUser', {}, res => {
   }
 })
 ```
+
+# 4.在Vue中的应用
+可以在`main.js`中调用`getBridge()`，在获取bridge后，执行
+```javascript
+Object.defineProperty(Vue.prototype, '$bridge', {
+  value: bridge,
+  writable: false
+})
+```
+之后在每个组件中都可以通过`this.$bridge`来使用bridge
